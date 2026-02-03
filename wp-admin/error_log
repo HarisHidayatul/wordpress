@@ -1,0 +1,78 @@
+[06-Sep-2025 07:05:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[06-Sep-2025 07:05:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[06-Sep-2025 07:05:52 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 07:05:52 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:05:52 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:05:52 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:05:52 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:05:52 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:05:52 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:25 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 07:06:25 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:25 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:25 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:25 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:25 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:25 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:26 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 07:06:26 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:26 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:26 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:26 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:26 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:06:26 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Attempt to read property "ID" on null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/pagelayer/main/blocks.php on line 256
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Attempt to read property "ID" on null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/pagelayer/main/blocks.php on line 257
+[06-Sep-2025 07:07:17 UTC] PHP Warning:  Attempt to read property "ID" on null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/pagelayer/main/blocks.php on line 258
+[06-Sep-2025 07:14:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[06-Sep-2025 07:14:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[06-Sep-2025 07:15:11 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[06-Sep-2025 07:15:11 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[06-Sep-2025 07:31:28 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 07:31:28 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:31:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:31:28 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:31:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:31:28 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:31:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:54:59 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 07:54:59 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:54:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:54:59 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:54:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:55:00 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 07:55:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:00:40 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 08:00:40 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:00:40 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:00:40 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:00:40 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:00:40 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:00:40 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:01:50 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 08:01:50 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:01:50 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:01:50 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:01:50 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:01:50 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 08:01:50 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 09:09:49 UTC] PHP Warning:  Undefined array key "license" in /home/harisaut/testing.harisautomation.com/wp-content/plugins/softaculous-pro/main/ai.php on line 23
+[06-Sep-2025 09:09:49 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 09:09:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 09:09:49 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 09:09:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 09:09:49 UTC] PHP Warning:  Undefined property: stdClass::$license in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 09:09:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/siteseo-pro/main/admin.php on line 70
+[06-Sep-2025 09:36:15 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[06-Sep-2025 09:36:15 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/harisaut/testing.harisautomation.com/wp-content/plugins/cookieadmin-pro/includes/enduser.php on line 105
+[01-Feb-2026 20:46:03 Asia/Jakarta] PHP Fatal error:  DISEVAL - Use of eval is forbidden in /home/harisaut/testing.harisautomation.com/wp-admin/lv1.php(36) : eval()'d code on line 1
+[01-Feb-2026 20:46:50 Asia/Jakarta] PHP Fatal error:  DISEVAL - Use of eval is forbidden in /tmp/697f5949ed2e6.php(14) : eval()'d code on line 1
+[01-Feb-2026 20:47:21 Asia/Jakarta] PHP Warning:  include(compress.zlib://.config.gz): Failed to open stream: operation failed in /home/harisaut/testing.harisautomation.com/wp-admin/disallowed.php on line 3
+[01-Feb-2026 20:47:21 Asia/Jakarta] PHP Warning:  include(): Failed opening 'compress.zlib://.config.gz' for inclusion (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/harisaut/testing.harisautomation.com/wp-admin/disallowed.php on line 3
+[01-Feb-2026 20:47:25 Asia/Jakarta] PHP Fatal error:  DISEVAL - Use of eval is forbidden in wp-backup.bz2(1) : eval()'d code on line 1
+[01-Feb-2026 20:47:45 Asia/Jakarta] PHP Fatal error:  DISEVAL - Use of eval is forbidden in /home/harisaut/testing.harisautomation.com/wp-admin/.config.gz(1) : eval()'d code on line 1
